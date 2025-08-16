@@ -1,0 +1,39 @@
+node_modules
+# Keep environment variables out of version control
+.env
+dist/
+app.log
+.DS_Store
+yarn.lock
+.nyc_output
+/.tap
+/.idea
+/.idea
+/uploads
+.wrangler
+/.wrangler
+.wrangler/
+.dev.vars
+/.dev.vars
+./.dev.vars
+pnpm-workspace.yaml
+*.log
+
+# Test artifacts
+tests/**/*.old
+tests/**/temp-*
+tests/**/debug-*
+/coverage
+scripts/test-api.js
+
+# Claude Code Indexer
+code_index.db
+
+# Package build outputs (keep dist for publishing but exclude development artifacts)
+packages/**/build/
+packages/**/node_modules/
+packages/**/coverage/
+packages/**/*.tsbuildinfo
+worktrees
+
+agents/*

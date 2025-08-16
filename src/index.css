@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* This targets all MUI Button root elements */
+.MuiButton-root {
+  text-transform: capitalize!important;
+}
+
