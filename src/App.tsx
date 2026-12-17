@@ -12,8 +12,8 @@ function App() {
     <div className="font-sans">
       <Header />
       <HeroSection />
-      <FoodAppSection />
       <TravelAppSection />
+      <FoodAppSection />
       <FeaturesSection />
       <DownloadSection />
       <Footer />

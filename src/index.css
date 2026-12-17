@@ -2,8 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* This targets all MUI Button root elements */
 .MuiButton-root {
   text-transform: capitalize!important;
 }
-
