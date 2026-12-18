@@ -2,6 +2,7 @@
 // Chuỗi rỗng nghĩa là chưa cấu hình: UI phải ẩn hoặc disable phần tương ứng.
 export const APP_LINKS = {
   travelApp: process.env.REACT_APP_TRAVEL_APP_URL ?? "",
+  foodApp: process.env.REACT_APP_FOOD_APP_URL ?? "",
   travelIos: process.env.REACT_APP_TRAVEL_IOS_URL ?? "",
   travelAndroid: process.env.REACT_APP_TRAVEL_ANDROID_URL ?? "",
   contactEmail: process.env.REACT_APP_CONTACT_EMAIL ?? "",

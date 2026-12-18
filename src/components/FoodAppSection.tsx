@@ -16,10 +16,10 @@ export default function FoodAppSection() {
         <Chip label="Coming soon" color="primary" variant="outlined" />
       </div>
       <div className="grid grid-cols-2 gap-4 mt-8 lg:mt-0 lg:ml-12">
-        <img width={300} height={300} src="/images/amthuc.jpg" alt="Spring Rolls" className="rounded-xl shadow-lg" />
-        <img width={300} height={300} src="/images/coffee.jpg" alt="Vietnamese Coffee" className="rounded-xl shadow-lg" />
-        <img width={300} height={300} src="/images/img.png" alt="Bun Bo Hue" className="rounded-xl shadow-lg" />
-        <img width={300} height={300} src="/images/pho-2.jpg" alt="Street Market" className="rounded-xl shadow-lg" />
+        <img width={300} height={300} src="/images/amthuc.jpg" alt="Spring Rolls" className="image-hover rounded-xl shadow-lg" />
+        <img width={300} height={300} src="/images/coffee.jpg" alt="Vietnamese Coffee" className="image-hover rounded-xl shadow-lg" />
+        <img width={300} height={300} src="/images/img.png" alt="Bun Bo Hue" className="image-hover rounded-xl shadow-lg" />
+        <img width={300} height={300} src="/images/pho-2.jpg" alt="Street Market" className="image-hover rounded-xl shadow-lg" />
       </div>
     </div>
   );

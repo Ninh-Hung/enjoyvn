@@ -8,7 +8,7 @@ export default function FeaturesSection() {
       <h2 className="text-3xl font-bold mb-10">Why Choose EnjoyVN?</h2>
       <div className="grid md:grid-cols-3 gap-8">
         <div className="p-6 border rounded-xl shadow-sm">
-          <img src="/images/heart.png" alt="Local Expertise" className="mx-auto mb-4" />
+          <img src="/images/heart.png" alt="Local Expertise" className="image-hover mx-auto mb-4" />
           <h3 className="text-xl font-semibold mt-4">Local Expertise</h3>
           <p>Curated by Vietnamese locals who know the best spots</p>
         </div>

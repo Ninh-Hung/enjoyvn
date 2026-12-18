@@ -5,7 +5,7 @@ import { APP_LINKS } from "../config";
 
 type Props = { className?: string; light?: boolean };
 
-// "Download Travel App": trỏ tới REACT_APP_TRAVEL_APP_URL; rỗng thì cuộn tới #download.
+// "Download Travel": trỏ tới REACT_APP_TRAVEL_APP_URL; rỗng thì cuộn tới #download.
 export default function TravelCtaButton({ className, light }: Props) {
   const url = APP_LINKS.travelApp;
   const sx = light
@@ -24,7 +24,7 @@ export default function TravelCtaButton({ className, light }: Props) {
         className={className}
         sx={sx}
       >
-        Download Travel App
+        Download Travel
       </Button>
     );
   }
@@ -37,7 +37,7 @@ export default function TravelCtaButton({ className, light }: Props) {
       className={className}
       sx={sx}
     >
-      Download Travel App
+      Download Travel
     </Button>
   );
 }

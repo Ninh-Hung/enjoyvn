@@ -36,7 +36,7 @@ export default function HeroSection() {
               key={img.src}
               src={img.src}
               alt={img.alt}
-              className="rounded-xl shadow-lg object-cover w-full h-32 sm:h-40"
+              className="image-hover rounded-xl shadow-lg object-cover w-full h-32 sm:h-40"
             />
           ))}
         </div>

@@ -11,7 +11,7 @@ export default function DownloadSection() {
       <p className="mb-8">Get EnjoyVN Travel today. EnjoyVN Food is coming soon.</p>
       <div className="flex flex-col md:flex-row gap-6 justify-center items-center md:items-stretch">
         <div className="bg-white text-black rounded-xl p-6 shadow-md">
-          <img src="/images/airplane.png" alt="EnjoyVN Travel App" className="mb-4 rounded-lg mx-auto" />
+          <img src="/images/airplane.png" alt="EnjoyVN Travel" className="image-hover mb-4 rounded-lg mx-auto" />
           <h3 className="font-semibold text-lg mb-3">EnjoyVN Travel</h3>
           <div className="flex flex-wrap gap-4 justify-center">
             <StoreButton label="App Store" href={APP_LINKS.travelIos} icon={<AppleIcon />} />
@@ -19,7 +19,7 @@ export default function DownloadSection() {
           </div>
         </div>
         <div className="bg-white text-black rounded-xl p-6 shadow-md">
-          <img src="/images/daodia.png" alt="EnjoyVN Food App" className="mb-4 rounded-lg mx-auto" />
+          <img src="/images/daodia.png" alt="EnjoyVN Food" className="image-hover mb-4 rounded-lg mx-auto" />
           <h3 className="font-semibold text-lg mb-3">EnjoyVN Food</h3>
           <Chip label="Coming soon" color="primary" variant="outlined" />
         </div>

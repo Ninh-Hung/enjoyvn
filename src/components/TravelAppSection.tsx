@@ -7,10 +7,10 @@ export default function TravelAppSection() {
     <div id="travel" className="bg-brand-light">
       <div className="py-16 px-8 flex flex-col lg:flex-row items-center container mx-auto">
         <div className="grid grid-cols-2 gap-4 mb-8 lg:mb-0 lg:mr-12">
-          <img src="/images/ruongbacthang.jpg" alt="Rice terraces" className="rounded-xl shadow-lg" />
-          <img src="/images/canhdong.jpg" alt="Rice fields" className="rounded-xl shadow-lg" />
-          <img src="/images/thacnuoc.jpg" alt="Waterfall" className="rounded-xl shadow-lg" />
-          <img src="/images/phuquoc.jpg" alt="Phu Quoc" className="rounded-xl shadow-lg" />
+          <img src="/images/ruongbacthang.jpg" alt="Rice terraces" className="image-hover rounded-xl shadow-lg" />
+          <img src="/images/canhdong.jpg" alt="Rice fields" className="image-hover rounded-xl shadow-lg" />
+          <img src="/images/thacnuoc.jpg" alt="Waterfall" className="image-hover rounded-xl shadow-lg" />
+          <img src="/images/phuquoc.jpg" alt="Phu Quoc" className="image-hover rounded-xl shadow-lg" />
         </div>
         <div className="max-w-md">
           <h2 className="text-2xl font-bold flex items-center gap-2 mb-4">

@@ -15,7 +15,7 @@ export default function Footer() {
       <div className="grid md:grid-cols-4 gap-8">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <img src="/logo.png" alt="EnjoyVN logo" className="rounded-xl shadow-lg" width={32} height={32} />
+            <img src="/logo.webp" alt="EnjoyVN logo" className="rounded-xl shadow-lg" width={32} height={32} />
             <h3 className="text-xl font-bold text-white">EnjoyVN</h3>
           </div>
           <p className="text-sm">Your gateway to authentic Vietnamese experiences</p>
