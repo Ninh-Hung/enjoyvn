@@ -1,6 +1,8 @@
 node_modules
 # Keep environment variables out of version control
 .env
+.env.local
+.env.*.local
 dist/
 app.log
 .DS_Store
@@ -37,3 +39,4 @@ packages/**/*.tsbuildinfo
 worktrees
 
 agents/*
+/build

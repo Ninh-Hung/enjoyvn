@@ -2,8 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
+.image-hover {
+  transition: transform 220ms ease;
+}
+
+.image-hover:hover {
+  transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image-hover {
+    transition: none;
+  }
+
+  .image-hover:hover {
+    transform: none;
+  }
+}
+
 /* This targets all MUI Button root elements */
 .MuiButton-root {
   text-transform: capitalize!important;
 }
-
